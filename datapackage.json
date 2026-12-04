@@ -1,0 +1,122 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fantasy-romance-trope-spice-taxonomy",
+  "title": "Modern Fantasy Romance Literary Taxonomy: Trope Co-Occurrence, Sequel Spice Escalation & Pacing",
+  "homepage": "https://romantasyguide.com",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "fantasy-romance-trope-spice-taxonomy",
+      "path": "data/fantasy-romance-trope-spice-taxonomy.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "book_slug",
+            "type": "string",
+            "description": "Canonical book title URL slug."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Published book title."
+          },
+          {
+            "name": "author",
+            "type": "string",
+            "description": "Book author name."
+          },
+          {
+            "name": "pub_year",
+            "type": "integer",
+            "description": "Original English publication year."
+          },
+          {
+            "name": "pages",
+            "type": "integer",
+            "description": "Standard English print page count."
+          },
+          {
+            "name": "series_slug",
+            "type": "string",
+            "description": "Canonical series slug (null if standalone title)."
+          },
+          {
+            "name": "series_position",
+            "type": "integer",
+            "description": "Numeric reading order index within series (null if standalone)."
+          },
+          {
+            "name": "is_series_starter",
+            "type": "boolean",
+            "description": "True when book is Book 1 of its series."
+          },
+          {
+            "name": "setting_archetype",
+            "type": "string",
+            "description": "Primary worldbuilding/setting taxonomy tag."
+          },
+          {
+            "name": "spice_tier_1_to_5",
+            "type": "integer",
+            "description": "Normalized explicit romantic content tier (1 closed door to 5 very explicit; null if unrated)."
+          },
+          {
+            "name": "trope_count",
+            "type": "integer",
+            "description": "Count of distinct recurring romance tropes verified in reviews."
+          },
+          {
+            "name": "primary_trope",
+            "type": "string",
+            "description": "Alphabetically first verified trope tag for indexing."
+          },
+          {
+            "name": "trope_tags_pipe",
+            "type": "string",
+            "description": "Pipe-delimited alphabetical list of verified macro trope tags."
+          },
+          {
+            "name": "has_enemies_to_lovers",
+            "type": "boolean",
+            "description": "True when enemies_to_lovers trope tag is verified."
+          },
+          {
+            "name": "has_fated_mates",
+            "type": "boolean",
+            "description": "True when fated_mates trope tag is verified."
+          },
+          {
+            "name": "has_forced_proximity",
+            "type": "boolean",
+            "description": "True when forced_proximity trope tag is verified."
+          },
+          {
+            "name": "has_slow_burn",
+            "type": "boolean",
+            "description": "True when slow_burn trope tag is verified."
+          },
+          {
+            "name": "evidence_source_count",
+            "type": "integer",
+            "description": "Count of independent video review sources synthesized."
+          },
+          {
+            "name": "romantasyguide_url",
+            "type": "string",
+            "description": "Canonical RomantasyGuide page URL with spoiler/content/reading-order details."
+          }
+        ]
+      }
+    }
+  ],
+  "id": "https://doi.org/10.5281/zenodo.24826486"
+}
