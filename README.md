@@ -77,6 +77,10 @@ print(df.shape)
 
 This public taxonomy benchmark intentionally omits ending/cliffhanger statuses, spoiler alerts, detailed content warnings, reading-order guides, and personalized recommendation verdicts. Look up complete spoiler-safe series reading orders & read-alikes at [romantasyguide.com](https://romantasyguide.com).
 
+## Pipeline & Transcript Tooling
+
+Timestamped BookTube & BookTok transcript verification in our ingestion pipeline uses [Supadata](https://supadata.ai/?ref=romantasyguide) *(developer referral link)*.
+
 ## Citation (BibTeX)
 
 ```bibtex
