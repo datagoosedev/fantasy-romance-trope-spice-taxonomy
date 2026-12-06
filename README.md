@@ -75,7 +75,7 @@ print(df.shape)
 
 ## Scope, Methodology & Full Platform
 
-This public taxonomy benchmark intentionally omits ending/cliffhanger statuses, spoiler alerts, detailed content warnings, reading-order guides, and personalized recommendation verdicts. Look up complete spoiler-safe series reading orders & read-alikes at [romantasyguide.com](https://romantasyguide.com).
+This public taxonomy benchmark intentionally omits ending/cliffhanger statuses, spoiler alerts, detailed content warnings, reading-order guides, and personalized recommendation verdicts. Look up complete spoiler-safe series reading orders & read-alikes at [romantasyguide.com](https://romantasyguide.com), or browse the companion 250-book non-commercial index (`CC-BY-NC-4.0`) at [romantasyguide/romantasy-books-dataset](https://github.com/romantasyguide/romantasy-books-dataset).
 
 ## Pipeline & Transcript Tooling
 
